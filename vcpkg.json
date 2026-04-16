@@ -1,0 +1,11 @@
+{
+  "name": "spanfs-lite",
+  "version": "1.0.0",
+  "dependencies": [
+    "liburing",
+    "rocksdb",
+    "grpc",
+    "protobuf",
+    "blake3"
+  ]
+}

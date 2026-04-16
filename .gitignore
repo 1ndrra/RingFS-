@@ -1,0 +1,44 @@
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Build Directories (CMake & vcpkg)
+build/
+out/
+bin/
+vcpkg_installed/
+.vcpkg/
+
+# Local testing data (Do not commit your actual database state!)
+data/
+*.log
+
+# IDE files
+.vscode/
+.idea/
+*.swp

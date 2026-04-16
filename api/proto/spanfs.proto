@@ -1,0 +1,16 @@
+syntax = "proto3";
+package spanfs.api;
+
+service SpanFSCluster {
+  // Fetches a single 4KB to 8KB deduplicated chunk from a storage node
+  rpc FetchBlock(BlockRequest) returns (BlockResponse);
+}
+
+message BlockRequest {
+  string hash = 1;
+}
+
+message BlockResponse {
+  bytes data = 1;
+  bool found = 2;
+}
